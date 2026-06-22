@@ -1,0 +1,24 @@
+{
+  "name": "azzazkhan",
+  "owner": {
+    "name": "Azzaz Khan",
+    "email": "students.mails9@gmail.com"
+  },
+  "metadata": {
+    "description": "Azzaz's personal Claude Code plugin marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "azzazkhan-toolkit",
+      "description": "Personal Claude Code toolkit — git workflow, VPS deployment, browser automation",
+      "version": "1.0.0",
+      "author": "azzazkhan",
+      "source": {
+        "type": "github",
+        "repo": "azzazkhan/claude-plugin",
+        "ref": "master"
+      }
+    }
+  ]
+}
