@@ -1,0 +1,26 @@
+{
+  "name": "azzazkhan-toolkit",
+  "version": "1.0.0",
+  "description": "Azzaz's personal Claude Code toolkit — VPS deployment, browser automation, and git workflow.",
+  "author": "azzazkhan",
+  "license": "MIT",
+  "repository": "https://github.com/azzazkhan/claude-plugin",
+  "includes": {
+    "skills": true,
+    "agents": true,
+    "hooks": false,
+    "mcp-servers": false,
+    "settings": false
+  },
+  "skills": [
+    "agent-browser",
+    "git-workflow",
+    "vps-deployment"
+  ],
+  "agents": [
+    "context-manager",
+    "deployment-engineer",
+    "mcp-backend-engineer",
+    "technical-researcher"
+  ]
+}
